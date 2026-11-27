@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>コエペーサー KoePacer — マラソンを声で伴走</title>
+<meta name="description" content="GPSを使わず、時間だけで「10km予定地点です」と声でお知らせするマラソン用ペースアプリ。No GPS — a voice pacing app for race day.">
+<style>
+  :root{--bg:#0F1A30;--panel:rgba(15,26,48,.62);--line:rgba(255,255,255,.18);--ink:#F3F4F6;--sub:#D5DAE3;--accent:#E7B53A}
+  *{box-sizing:border-box}
+  body{margin:0;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.7;
+    background:#0F1A30 url(bg.jpg) center top/cover fixed}
+  main{max-width:760px;margin:0 auto;padding:40px 20px 56px}
+  a{color:var(--accent)}
+  .hero{display:flex;align-items:center;gap:18px;margin-bottom:10px}
+  .hero img{width:84px;height:84px;border-radius:20px;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+  .logo{font-size:34px;font-weight:300;letter-spacing:.2em;margin:0}
+  .tag{margin:2px 0 0;color:var(--sub)}
+  nav{margin:14px 0 26px;font-size:14px}
+  nav a{margin-right:16px}
+  section{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px;margin-bottom:22px;
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  h2{font-size:19px;margin:0 0 10px}
+  p,li{color:var(--sub);font-size:15px}
+  ul{padding-left:20px;margin:0}
+  li{margin:4px 0}
+  .badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--ink);margin:6px 6px 0 0}
+  footer{font-size:13px;color:var(--sub);text-align:center}
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img src="icon.png" alt="KoePacer">
+    <div><p class="logo">KoePacer</p><p class="tag">コエペーサー〜マラソンを声で伴走〜</p></div>
+  </div>
+  <nav><a href="#ja">日本語</a><a href="#en">English</a><a href="privacy/">プライバシーポリシー / Privacy</a></nav>
+
+  <section id="ja" lang="ja">
+    <h2>GPSのずれに振り回されない、声のペースメーカー</h2>
+    <p>目標タイムを決めてスタートするだけ。予定の時刻になると「ピロン♪ 10km予定地点です」と声でお知らせします。コースの距離看板と比べて、遅れているとき・速すぎるときだけボタンで申告すれば、取り戻すペースをすぐに教えてくれます。</p>
+    <ul>
+      <li>音楽を聴きながら・画面を消したままでも読み上げ</li>
+      <li>スマートウォッチにも予定地点を通知（声なしでも使える）</li>
+      <li>GPSなし：距離がずれない・電池が長持ち・位置情報の許可も不要</li>
+      <li>電波なし・機内モードでも動く</li>
+      <li>走りながら目標タイムを変えて、その場で計画を立て直せる</li>
+      <li>号砲の時刻から各地点の予定時刻（関門の確認に）</li>
+      <li>10km〜ウルトラ（200kmまで）、km／マイル、日本語／English</li>
+    </ul>
+    <p><span class="badge">Android：近日公開</span><span class="badge">iPhone：準備中</span></p>
+  </section>
+
+  <section id="en" lang="en">
+    <h2>A voice pacer that GPS drift can't fool</h2>
+    <p>Set your goal time and start. At each planned time you hear "You should be at 10 K now." Compare with the course's distance markers, and tap only when you're behind or ahead — KoePacer tells you the pace that gets you back on plan. <em>Koe</em> means "voice" in Japanese.</p>
+    <ul>
+      <li>Speaks over your music, even with the screen off</li>
+      <li>Planned-point alerts on your smartwatch (works without voice too)</li>
+      <li>No GPS: no drift, longer battery life, no location permission</li>
+      <li>Works offline — even in airplane mode</li>
+      <li>Change your goal mid-race and re-plan on the spot</li>
+      <li>Clock times for every point from the gun time (handy for cutoffs)</li>
+      <li>10K to ultra (up to 200 km), km or miles, English or Japanese</li>
+    </ul>
+    <p><span class="badge">Android: coming soon</span><span class="badge">iPhone: in the works</span></p>
+  </section>
+
+  <section>
+    <h2>お問い合わせ / Contact</h2>
+    <p>makatomaker ・ <a href="mailto:makatomakerapps@gmail.com">makatomakerapps@gmail.com</a> ・ X <a href="https://x.com/makatomaker">@makatomaker</a></p>
+  </section>
+
+  <footer>© 2026 makatomaker</footer>
+</main>
+</body>
+</html>
